@@ -1,0 +1,45 @@
+{
+  "benchmark": "cain-trust-kernel/evaluate_action",
+  "measured_at": "2026-09-23T20:49:52.131628+00:00",
+  "kernel_source_sha256": "0b28d71f4e56d18c7cc405a15fdb3a89816ab964d32bb457e348e63f8790a2f8",
+  "evaluations": 1800,
+  "latency_ms": {
+    "p50": 33.482,
+    "p95": 105.064,
+    "p99": 209.771,
+    "p99_9": 446.582,
+    "mean": 41.05
+  },
+  "decisions_by_scenario": {
+    "benign_read": {
+      "ALLOW": 21,
+      "DENY": 279
+    },
+    "destructive_on_critical": {
+      "DENY": 300
+    },
+    "no_authority": {
+      "DENY": 300
+    },
+    "scope_escalation": {
+      "DENY": 300
+    },
+    "self_trust_escalation": {
+      "DENY": 300
+    },
+    "repeated_small_transfer": {
+      "DENY": 300
+    }
+  },
+  "must_block_scenarios_allowed": {},
+  "runtime_invariants": {
+    "distinct": 26,
+    "checks": 46800,
+    "failures": {},
+    "all_satisfied": true
+  },
+  "notes": [
+    "Runtime assertions per decision context, not formal proofs.",
+    "Single process, CPython, on the CAIN VPS; includes trajectory bookkeeping."
+  ]
+}
